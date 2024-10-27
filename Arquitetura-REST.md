@@ -22,6 +22,6 @@ Comparação com Outras Arquiteturas
 REST está na moda, mas não sozinho. SOAP e GraphQL também têm papéis. SOAP é um protocolo mais pesado usado em aplicativos empresariais de alta segurança e alta confiabilidade, mas com muito mais sobrecarga. GraphQL, por outro lado, é tudo sobre flexibilidade de consulta, onde um cliente pode solicitar precisamente os dados de que precisa; dessa forma, o tráfego de rede é minimizado. Mesmo assim, REST é eficaz e usado, com padrões fortes que podem acomodar a maioria dos casos de uso.
 # Conclusão
 REST permanece uma escolha de valor inestimável para o desenvolvimento de APIs na web. Sua arquitetura atende tanto ao desenvolvimento de sistemas distribuídos quanto à implementação de microsserviços com flexibilidade e escalabilidade. Para empresas que buscam simplicidade e adaptação em um ambiente digital em constante mudança, REST é a escolha natural.
-### Referências
+# Referências
 •	Fielding, R.T. (2000). "Architectural Styles and the Design of Network-based Software Architectures." University of California, Irvine. <br>
 •	Boaglio, F. (2021). Kildeactivering: Acelerando o Desenvolvimento de Microsserviços. Rio de Janeiro: Casa do Código.
